@@ -1,0 +1,53 @@
+{
+  "name": "local-addon-wp-hydrate",
+  "productName": "WP Hydrate",
+  "version": "1.0.0",
+  "author": "Aayush",
+  "keywords": [
+    "local-addon"
+  ],
+  "bgColor": "#21759b",
+  "icon": "icon.svg",
+  "slug": "wp-hydrate",
+  "description": "Install any WordPress core version and manifest plugins without touching wp-content",
+  "main": "lib/main.js",
+  "renderer": "lib/renderer.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/uraayush/WP-Hydrate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/uraayush/WP-Hydrate/issues"
+  },
+  "license": "GPL-3.0",
+  "files": [
+    "lib/",
+    "icon.svg",
+    "manifest.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "jest",
+    "package": "bash scripts/make-release-tgz.sh"
+  },
+  "dependencies": {
+    "extract-zip": "^2.0.1"
+  },
+  "bundledDependencies": [
+    "extract-zip"
+  ],
+  "devDependencies": {
+    "@getflywheel/local": "^10.1.2",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.14.0",
+    "electron": "^45.3.4",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "local-by-flywheel": ">=9.0.0"
+  }
+}

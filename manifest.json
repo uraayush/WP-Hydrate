@@ -1,0 +1,8 @@
+{
+  "name": "local-addon-wp-hydrate",
+  "version": "1.0.0",
+  "author": "Aayush",
+  "description": "Install any WordPress core version and manifest plugins without touching wp-content",
+  "main": "lib/main.js",
+  "type": "app"
+}

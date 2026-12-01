@@ -1,0 +1,7 @@
+{
+  "plugins": ["contact-form-7", "woocommerce", "advanced-custom-fields"],
+  "premium": [
+    "My Premium Plugin — install manually for now",
+    "https://vendor.example/private-plugin.zip"
+  ]
+}

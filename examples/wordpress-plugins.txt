@@ -1,0 +1,5 @@
+# Example plugin list — copy to your site's webroot as wordpress-plugins.txt
+# Comma- or newline-separated. Use WordPress.org slugs, not display titles.
+contact-form-7,
+woocommerce
+advanced-custom-fields
